@@ -1,0 +1,122 @@
+ion-toolbar {
+  --background: transparent;
+  --min-height: 150px;
+  position: relative;
+  overflow: hidden;
+}
+
+ion-title {
+  display: flex;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+  padding-left: 10px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+ion-title ion-icon {
+  margin-right: 5px;
+  font-size: 24px;
+}
+
+.illustration-bubble-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 50px;
+  position: relative;
+  z-index: 1;
+}
+
+.illustration {
+  width: 150px;
+  height: auto;
+  margin-bottom: -20px;
+}
+
+.text-bubble {
+  background-color: #ffdb58;
+  border: 2px solid #000;
+  border-radius: 15px;
+  padding: 15px;
+  position: relative;
+  width: 80%;
+  max-width: 300px;
+  text-align: center;
+  box-shadow: 3px 3px 0 #000;
+}
+
+.items-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  padding: 15px 0;
+}
+
+.grid-item {
+  background-color: #ffdb58;
+  border: 2px solid #000;
+  border-radius: 12px;
+  padding: 10px;
+  text-align: center;
+  box-shadow: 3px 3px 0 #000;
+}
+
+.item-icon-wrapper {
+  background-color: #a963e6;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 10px;
+  font-size: 24px;
+  color: white;
+}
+
+.salvar-button, .add-button {
+  --background: #a963e6;
+}
+
+.form-item-wrapper {
+  display: flex;
+  align-items: center;
+  background-color: #f0f0f0;
+  border: 2px solid #000;
+  border-radius: 10px;
+  padding: 8px 15px;
+  margin-bottom: 15px;
+  box-shadow: 3px 3px 0 #000;
+}
+
+.form-icon {
+  font-size: 24px;
+  margin-right: 10px;
+}
+
+.form-icon.orange { color: #ff8c00; }
+.form-icon.blue { color: #007bff; }
+.form-icon.green { color: #28a745; }
+.form-icon.yellow { color: #ffc107; }
+
+.footer-toolbar {
+  --background: #f8f8f8;
+  border-top: 1px solid #ddd;
+}
+
+ion-tab-bar {
+  --background: transparent;
+}
+
+ion-tab-button {
+  --color: #666;
+  --color-selected: #a963e6;
+  flex-direction: column;
+}
+
+ion-tab-button ion-icon {
+  font-size: 24px;
+  margin-bottom: 2px;
+}

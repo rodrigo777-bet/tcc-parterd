@@ -47,7 +47,19 @@ const routes: Routes = [
   {
     path: '',
     loadChildren: () => import('./video/video.module').then( m => m.VideoPageModule)
+  },  {
+    path: 'meu-dia',
+    loadChildren: () => import('./meu-dia/meu-dia.module').then( m => m.MeuDiaPageModule)
+  },
+  {
+    path: 'adicionar',
+    loadChildren: () => import('./adicionar/adicionar.module').then( m => m.AdicionarPageModule)
+  },
+  {
+    path: 'meus-contatos',
+    loadChildren: () => import('./meus-contatos/meus-contatos.module').then( m => m.MeusContatosPageModule)
   }
+
 
 ];
 

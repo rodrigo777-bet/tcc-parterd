@@ -1,0 +1,107 @@
+<ion-header class="ion-no-border">
+  <ion-toolbar class="header-toolbar-contatos">
+    <div class="header-bg"></div>
+    <div class="header-content">
+      <ion-icon name="heart-outline" class="title-icon"></ion-icon>
+      <ion-title>Contatos</ion-title>
+    </div>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding meus-contatos-content">
+  <div class="state-container" *ngIf="!hasContacts && !isAdding && !isEditing">
+    <div class="voice-icon">
+      <ion-icon name="volume-high"></ion-icon>
+    </div>
+    <div class="illustration-bubble-container">
+      <img src="assets/images/menina-meuscontatos.png" alt="Ilustração" class="illustration" />
+      <div class="text-bubble">
+        <p>Nessa tela, você pode adicionar os contatos das pessoas importantes para você. Para adicionar, clique no botão roxo abaixo e registre as informações.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="state-container" *ngIf="hasContacts && !isAdding && !isEditing">
+    <div class="voice-icon">
+      <ion-icon name="volume-high"></ion-icon>
+    </div>
+    <div class="contacts-list">
+      <div class="contact-card">
+        <div class="contact-details">
+          <p class="contact-name">Maria Silva</p>
+          <span class="contact-relation">Filha</span>
+          <p class="contact-phone">11 9191-1919</p>
+          </div>
+        <ion-button fill="clear" class="edit-btn">
+          <ion-icon name="pencil-outline"></ion-icon> Editar
+        </ion-button>
+        <ion-button fill="clear" class="delete-btn">
+          <ion-icon name="trash-outline"></ion-icon> Excluir
+        </ion-button>
+      </div>
+      </div>
+  </div>
+
+  <div class="state-container" *ngIf="isAdding || isEditing">
+    <div class="voice-icon">
+      <ion-icon name="volume-high"></ion-icon>
+    </div>
+    <div class="form-wrapper">
+      <div class="form-item-wrapper">
+        <ion-icon name="add-circle" class="form-icon"></ion-icon>
+        <ion-label>Nome</ion-label>
+        <ion-input></ion-input>
+      </div>
+      <div class="form-item-wrapper">
+        <ion-icon name="add-circle" class="form-icon"></ion-icon>
+        <ion-label>Relação</ion-label>
+        <ion-input></ion-input>
+      </div>
+      <div class="form-item-wrapper">
+        <ion-icon name="add-circle" class="form-icon"></ion-icon>
+        <ion-label>Telefone</ion-label>
+        <ion-input type="tel"></ion-input>
+      </div>
+      <div class="form-item-wrapper">
+        <ion-icon name="add-circle" class="form-icon"></ion-icon>
+        <ion-label>Endereço</ion-label>
+        <ion-input></ion-input>
+      </div>
+      <div class="form-item-wrapper">
+        <ion-icon name="add-circle" class="form-icon"></ion-icon>
+        <ion-label>Foto</ion-label>
+        <input type="file" />
+      </div>
+      <div class="form-item-wrapper">
+        <ion-icon name="add-circle" class="form-icon"></ion-icon>
+        <ion-label>Áudio</ion-label>
+        <input type="file" />
+      </div>
+    </div>
+    <ion-button expand="block" class="salvar-button">Salvar</ion-button>
+    <div class="back-link" (click)="isAdding = false; isEditing = false;">
+      <ion-icon name="chevron-back"></ion-icon> Voltar
+    </div>
+  </div>
+
+  <ion-fab vertical="bottom" horizontal="end" slot="fixed" *ngIf="!isAdding && !isEditing">
+    <ion-fab-button class="add-button" (click)="isAdding = true">
+      <ion-icon name="add"></ion-icon>
+    </ion-fab-button>
+  </ion-fab>
+</ion-content>
+
+<ion-footer>
+  <ion-toolbar>
+    <ion-tab-bar slot="bottom">
+      <ion-tab-button>
+        <ion-icon name="home-outline"></ion-icon>
+        <ion-label>Início</ion-label>
+      </ion-tab-button>
+      <ion-tab-button>
+        <ion-icon name="ellipsis-horizontal-circle-outline"></ion-icon>
+        <ion-label>Mais</ion-label>
+      </ion-tab-button>
+    </ion-tab-bar>
+  </ion-toolbar>
+</ion-footer>

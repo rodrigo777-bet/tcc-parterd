@@ -1,0 +1,42 @@
+ion-toolbar.header-toolbar-adicionar {
+  --background: #a963e6; /* Cor roxa, para combinar com o botão "Adicionar" */
+}
+
+.add-form {
+  padding: 10px;
+}
+
+.form-item {
+  --border-color: #ddd;
+  --background: transparent;
+  margin-bottom: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 5px;
+}
+
+.form-icon {
+  color: #a963e6; /* Ícone roxo */
+  font-size: 24px;
+  margin-right: 10px;
+}
+
+.file-item {
+  border: none;
+  --background: transparent;
+  padding: 5px;
+  margin-bottom: 12px;
+}
+
+.salvar-button {
+  --background: #a963e6;
+  margin-top: 30px;
+}
+
+.back-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 15px;
+  color: #666;
+}

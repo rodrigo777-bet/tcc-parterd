@@ -1,0 +1,76 @@
+.header-toolbar-contatos {
+  --background: #fff;
+}
+.header-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 150px;
+  background-color: #ffa07a;
+  border-bottom-right-radius: 50%;
+  z-index: -1;
+}
+.header-content {
+  display: flex;
+  align-items: center;
+  position: relative;
+  height: 100%;
+  padding-left: 20px;
+  color: #000;
+}
+.title-icon {
+  font-size: 24px;
+}
+.voice-icon {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  font-size: 40px;
+  color: red;
+  border: 3px solid #000;
+  border-radius: 50%;
+  padding: 5px;
+  background: white;
+}
+.illustration-bubble-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 50px;
+}
+.illustration {
+  width: 150px;
+  height: auto;
+}
+.text-bubble {
+  background-color: #ffa07a;
+  border: 2px solid #000;
+  border-radius: 15px;
+  padding: 15px;
+  margin-top: -20px;
+  position: relative;
+}
+.salvar-button, .add-button {
+  --background: #a963e6;
+}
+.delete-btn {
+  --color: #e63946;
+}
+.contact-card {
+  background: white;
+  border: 2px solid #ffa07a;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.contact-relation {
+  background-color: #a963e6;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 10px;
+  font-size: 12px;
+}

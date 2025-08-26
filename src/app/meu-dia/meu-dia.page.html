@@ -1,0 +1,101 @@
+<div class="header-svg-container">
+  <svg xmlns="http://www.w3.org/2000/svg" width="412" height="365" viewBox="0 0 412 365" fill="none">
+  <path d="M-35 -18H621V365C433.901 115.251 174.347 172.943 -35 365V-18Z" fill="#9C3FC3"/>
+  </svg>
+
+  </div>
+
+<ion-content class="ion-padding">
+  <!-- BOTÃO DE VOLUME APLICADO AQUI -->
+  <ion-button class="audio-btn">
+    <ion-icon name="volume-high"></ion-icon>
+  </ion-button>
+
+  <!-- Visualização: Sem itens de agenda -->
+  <div class="state-container" *ngIf="!hasItems && !isAdding && !isEditing">
+    <div class="illustration-bubble-container">
+      <img src="assets/images/menina-meudia.png" alt="Ilustração" class="illustration" />
+      <div class="text-bubble">
+        <p>Nessa tela, você pode registrar momentos do seu dia, como o almoço. Para adicionar, basta clicar no botão abaixo. Lembre-se tudo o que for adicionado será apagado automaticamente à meia noite</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Visualização: Com itens de agenda (grid) -->
+  <div class="state-container" *ngIf="hasItems && !isAdding && !isEditing">
+    <h2 class="day-title">Sexta-Feira</h2>
+    <div class="items-grid">
+      <!-- Exemplo de item na grade -->
+      <div class="grid-item">
+        <div class="item-icon-wrapper">
+          <ion-icon name="play-circle-outline"></ion-icon>
+        </div>
+        <p class="item-title">Café da Manhã</p>
+        <span class="item-time">7:00</span>
+        <ion-button fill="clear" size="small" class="edit-btn">
+          <ion-icon name="pencil-outline"></ion-icon> Editar
+        </ion-button>
+      </div>
+      <!-- Outros itens... -->
+    </div>
+  </div>
+
+  <!-- Visualização: Formulário de adição/edição -->
+  <div class="state-container" *ngIf="isAdding || isEditing">
+    <div class="form-wrapper">
+      <div class="form-item-wrapper">
+        <ion-icon name="add-circle" class="form-icon orange"></ion-icon>
+        <ion-label>Dia da semana</ion-label>
+        <ion-input></ion-input>
+      </div>
+      <!-- Outros campos... -->
+      <div class="form-item-wrapper">
+        <ion-icon name="add-circle" class="form-icon blue"></ion-icon>
+        <ion-label>Título</ion-label>
+        <ion-input></ion-input>
+      </div>
+      <div class="form-item-wrapper">
+        <ion-icon name="add-circle" class="form-icon green"></ion-icon>
+        <ion-label>Horário</ion-label>
+        <ion-input type="time"></ion-input>
+      </div>
+      <div class="form-item-wrapper">
+        <ion-icon name="add-circle" class="form-icon yellow"></ion-icon>
+        <ion-label>Vídeo ou foto</ion-label>
+        <input type="file" />
+        <ion-text *ngIf="isEditing">video anexado</ion-text>
+      </div>
+    </div>
+    <ion-button expand="block" class="salvar-button">Salvar</ion-button>
+    <div class="back-link" (click)="isAdding = false; isEditing = false;">
+      <ion-icon name="chevron-back"></ion-icon> Voltar
+    </div>
+  </div>
+
+  <!-- Botão flutuante para adicionar -->
+  <ion-fab vertical="bottom" horizontal="end" slot="fixed" *ngIf="!isAdding && !isEditing">
+    <ion-fab-button class="add-button" (click)="isAdding = true">
+      <ion-icon name="add"></ion-icon>
+    </ion-fab-button>
+  </ion-fab>
+</ion-content>
+
+<!-- Navegação de rodapé -->
+<ion-footer>
+  <ion-toolbar class="footer-toolbar">
+    <ion-tab-bar slot="bottom">
+      <ion-tab-button>
+        <ion-icon name="arrow-back"></ion-icon>
+        <ion-label>Voltar</ion-label>
+      </ion-tab-button>
+      <ion-tab-button>
+        <ion-icon name="home"></ion-icon>
+        <ion-label>Início</ion-label>
+      </ion-tab-button>
+      <ion-tab-button>
+        <ion-icon name="ellipsis-horizontal"></ion-icon>
+        <ion-label>Mais</ion-label>
+      </ion-tab-button>
+    </ion-tab-bar>
+  </ion-toolbar>
+</ion-footer>
